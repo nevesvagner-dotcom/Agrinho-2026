@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="agrinho, agricultura sustentável, meio ambiente, produção rural">
+    <title>Agricultura Sustentável - Agrinho 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="inicio">
+        <nav class="menu">
+            <h1>Agro Sustentável</h1>
+
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#praticas">Práticas</a></li>
+                <li><a href="#simulador">Simulador</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+            </ul>
+
+            <button id="botao-tema">Modo escuro</button>
+        </nav>
+
+        <section class="banner">
+            <div>
+                <p class="tag">Projeto Agrinho 2026</p>
+                <h2>Agro forte, futuro sustentável</h2>
+                <p>
+                    A agricultura sustentável busca produzir alimentos, preservar o solo,
+                    economizar água e proteger a natureza para as próximas gerações.
+                </p>
+                <a class="botao-principal" href="#sobre">Começar leitura</a>
+            </div>
+
+            <div class="ilustracao">
+                🌱🚜🌎
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <section id="sobre" class="secao">
+            <h2>O que é agricultura sustentável?</h2>
+            <p>
+                Agricultura sustentável é uma forma de produzir no campo respeitando o
+                meio ambiente. Ela procura equilibrar a produção de alimentos com o cuidado
+                com o solo, a água, os animais, as plantas e as pessoas.
+            </p>
+
+            <p>
+                Isso não significa produzir menos. Significa produzir melhor, usando tecnologia,
+                planejamento e práticas que reduzem desperdícios e evitam danos à natureza.
+            </p>
+        </section>
+
+        <section id="praticas" class="secao destaque">
+            <h2>Práticas sustentáveis no campo</h2>
+
+            <div class="cards">
+                <article class="card">
+                    <h3>Plantio direto</h3>
+                    <p>
+                        Mantém a palhada sobre o solo, ajudando a evitar erosão,
+                        conservar umidade e melhorar a fertilidade.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Rotação de culturas</h3>
+                    <p>
+                        Alterna diferentes plantações na mesma área, diminuindo pragas
+                        e melhorando a saúde do solo.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Uso consciente da água</h3>
+                    <p>
+                        A irrigação planejada reduz o desperdício e garante que a água
+                        seja usada de forma responsável.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Proteção das matas</h3>
+                    <p>
+                        A preservação de matas ciliares protege rios, nascentes e a
+                        biodiversidade do campo.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section id="simulador" class="secao">
+            <h2>Simulador de sustentabilidade</h2>
+            <p>
+                Escolha quantas práticas sustentáveis uma propriedade rural utiliza e veja
+                o impacto positivo estimado.
+            </p>
+
+            <label for="nivel">Quantidade de práticas sustentáveis:</label>
+            <input type="range" id="nivel" min="0" max="4" value="2">
+
+            <div class="resultado">
+                <p id="texto-nivel">A propriedade usa 2 práticas sustentáveis.</p>
+                <strong id="mensagem-impacto">Impacto positivo moderado.</strong>
+            </div>
+        </section>
+
+        <section id="quiz" class="secao destaque">
+            <h2>Quiz da agricultura sustentável</h2>
+            <p>Responda às perguntas e teste seus conhecimentos.</p>
+
+            <div class="quiz-box">
+                <p id="pergunta">Clique no botão para iniciar o quiz.</p>
+
+                <div id="opcoes" class="opcoes"></div>
+
+                <button id="botao-iniciar">Iniciar quiz</button>
+                <p id="placar">Pontuação: 0</p>
+            </div>
+        </section>
+
+        <section class="secao">
+            <h2>Conclusão</h2>
+            <p>
+                O futuro do campo depende do equilíbrio entre produção e preservação.
+                Com conhecimento, tecnologia e responsabilidade, é possível fortalecer
+                o agronegócio e cuidar do meio ambiente ao mesmo tempo.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto desenvolvido para o Concurso Agrinho 2026.</p>
+        <p>Tema: Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
